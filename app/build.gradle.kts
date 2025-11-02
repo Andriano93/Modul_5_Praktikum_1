@@ -4,14 +4,14 @@ plugins {
 }
 
 android {
-    namespace = "com.dinkes.heri.menuexample"
+    namespace = "com.example.andriano.menuexample"
     compileSdk = 36
     buildFeatures {
         viewBinding = true
     }
 
     defaultConfig {
-        applicationId = "com.dinkes.heri.menuexample"
+        applicationId = "com.example.andriano.menuexample"
         minSdk = 24
         targetSdk = 36
         versionCode = 1

@@ -1,4 +1,4 @@
-package com.dinkes.heri.menuexample
+package com.example.andriano.menuexample
 
 import android.os.Bundle
 import android.view.Menu
@@ -7,7 +7,7 @@ import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
-import com.dinkes.heri.menuexample.databinding.ActivityMainBinding
+import com.example.andriano.menuexample.databinding.ActivityMainBinding
 import com.google.android.material.snackbar.Snackbar
 
 class MainActivity : AppCompatActivity() {
